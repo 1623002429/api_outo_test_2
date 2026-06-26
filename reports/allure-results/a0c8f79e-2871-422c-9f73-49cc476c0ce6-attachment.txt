@@ -1,0 +1,15 @@
+{
+  "params": {
+    "projectId": 26
+  },
+  "json": {
+    "domainType": "GROUP",
+    "domainCode": "主题编码20260612160123",
+    "domainName": "主题名称20260612160123",
+    "domainDesc": "描述20260612160123",
+    "sortNum": 0,
+    "__dirty": true,
+    "_status": "create"
+  },
+  "timeout": 20
+}

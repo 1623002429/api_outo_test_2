@@ -1,0 +1,31 @@
+INFO     api-test:request_client.py:26 ====================================================================================================
+INFO     api-test:request_client.py:27 Case: 删除主题
+INFO     api-test:request_client.py:28 Request: DELETE https://daas-api-test.inovance.com/xcor/v1/4/assets-domains
+INFO     api-test:request_client.py:29 Params: {
+  "projectId": 26
+}
+INFO     api-test:request_client.py:30 Body: {
+  "objectVersionNumber": 2,
+  "_token": "Q8+ukE5uf4hLxrDS6KjGj3rTq00ECtHOoAaHZ0gjbE7oro/ZoZpfNVdXxoLFqZWzEI4EPJwHFB9LzEoJSdSLMtwDWlYvE3M6HMrf1ExoFNo=",
+  "domainId": 1450,
+  "domainName": "主题名称202606121601231",
+  "domainDesc": "描述20260612160123",
+  "enabledFlag": 1,
+  "projectId": 26,
+  "tenantId": 4,
+  "domainCode": "主题编码20260612160123",
+  "parentId": 0,
+  "domainType": "GROUP",
+  "domainPath": "主题名称202606121601231",
+  "sortNum": 0,
+  "levelSequence": 0,
+  "levelMeaning": "主题域",
+  "__dirty": false
+}
+INFO     api-test:request_client.py:32 Response status: 204
+INFO     api-test:request_client.py:33 Response body: 
+INFO     api-test:request_client.py:34 ====================================================================================================
+INFO     api-test:assert_util.py:59 Assert type=status_code path=- expected=204 actual=204
+INFO     api-test:assert_util.py:67 Assert result=PASS
+INFO     api-test:assert_util.py:47 Assert type=empty_body path=- expected=<empty> actual=''
+INFO     api-test:assert_util.py:51 Assert result=PASS

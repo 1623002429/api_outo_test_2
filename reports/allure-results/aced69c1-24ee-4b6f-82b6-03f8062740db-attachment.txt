@@ -1,0 +1,17 @@
+{
+  "params": {
+    "projectId": 26
+  },
+  "json": {
+    "domainType": "DOMAIN",
+    "domainCode": "子主题编码20260612160123",
+    "domainName": "子主题名称20260612160123",
+    "parentName": "主题名称202606121601231",
+    "parentId": 1450,
+    "domainDesc": "子主题描述",
+    "sortNum": 0,
+    "__dirty": true,
+    "_status": "create"
+  },
+  "timeout": 20
+}

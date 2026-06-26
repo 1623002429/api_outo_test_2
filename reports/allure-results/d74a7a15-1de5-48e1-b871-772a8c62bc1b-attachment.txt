@@ -1,0 +1,26 @@
+INFO     api-test:request_client.py:26 ====================================================================================================
+INFO     api-test:request_client.py:27 Case: 根据主题创建子主题
+INFO     api-test:request_client.py:28 Request: POST https://daas-api-test.inovance.com/xcor/v1/4/assets-domains
+INFO     api-test:request_client.py:29 Params: {
+  "projectId": 26
+}
+INFO     api-test:request_client.py:30 Body: {
+  "domainType": "DOMAIN",
+  "domainCode": "子主题编码20260612160123",
+  "domainName": "子主题名称20260612160123",
+  "parentName": "主题名称202606121601231",
+  "parentId": 1450,
+  "domainDesc": "子主题描述",
+  "sortNum": 0,
+  "__dirty": true,
+  "_status": "create"
+}
+INFO     api-test:request_client.py:32 Response status: 200
+INFO     api-test:request_client.py:33 Response body: {"objectVersionNumber":1,"_token":"Q8+ukE5uf4hLxrDS6KjGj3rTq00ECtHOoAaHZ0gjbE7oro/ZoZpfNVdXxoLFqZWzsZ5HJ1imeOttcc2KQhIij9wDWlYvE3M6HMrf1ExoFNo=","_status":"create","domainId":1451,"domainName":"子主题名称20260612160123","domainDesc":"子主题描述","projectId":26,"tenantId":4,"domainCode":"子主题编码20260612160123","parentId":1450,"domainType":"DOMAIN","domainPath":"主题名称202606121601231/子主题名称20260612160123","sortNum":0,"parentName":"主题名称202606121601231","__dirty":true}
+INFO     api-test:request_client.py:34 ====================================================================================================
+INFO     api-test:assert_util.py:59 Assert type=status_code path=- expected=200 actual=200
+INFO     api-test:assert_util.py:67 Assert result=PASS
+INFO     api-test:assert_util.py:59 Assert type=json_equal path=$.parentId expected=1450 actual=1450
+INFO     api-test:assert_util.py:67 Assert result=PASS
+INFO     api-test:assert_util.py:73 Assert type=json_contains path=$.domainPath expected_contains='主题名称202606121601231' actual='主题名称202606121601231/子主题名称20260612160123'
+INFO     api-test:assert_util.py:81 Assert result=PASS

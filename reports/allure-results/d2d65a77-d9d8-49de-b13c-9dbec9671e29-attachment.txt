@@ -1,0 +1,24 @@
+{
+  "params": {
+    "projectId": 26
+  },
+  "json": {
+    "objectVersionNumber": 1,
+    "_token": "Q8+ukE5uf4hLxrDS6KjGj3rTq00ECtHOoAaHZ0gjbE7oro/ZoZpfNVdXxoLFqZWzsZ5HJ1imeOttcc2KQhIij9wDWlYvE3M6HMrf1ExoFNo=",
+    "domainId": 1451,
+    "domainName": "子主题名称20260612160123",
+    "domainDesc": "子主题描述",
+    "enabledFlag": 1,
+    "projectId": 26,
+    "tenantId": 4,
+    "domainCode": "子主题编码20260612160123",
+    "parentId": 1450,
+    "domainType": "DOMAIN",
+    "domainPath": "主题名称202606121601231/子主题名称20260612160123",
+    "sortNum": 0,
+    "levelSequence": 1,
+    "levelMeaning": "主题",
+    "__dirty": false
+  },
+  "timeout": 20
+}
